@@ -1,53 +1,109 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NHL Home-Ice Advantage | Project Under Construction</title>
-<style>
-  * {box-sizing:border-box}
-  body {margin:0;background:#060d25;color:#edf5ff;text-align:center;font-family:Verdana,Arial,sans-serif;background-image:radial-gradient(1px 1px at 22px 35px,#c9e5ff 95%,transparent),radial-gradient(1px 1px at 88px 103px,#91afd0 95%,transparent);background-size:150px 145px}
-  main {max-width:780px;margin:45px auto;padding:0 20px}
-  header {background:#102d50;border:3px ridge #90b7d6;padding:28px 20px;box-shadow:5px 5px 0 #000}
-  .eyebrow {font:700 13px 'Courier New',monospace;color:#bcd9ef;letter-spacing:2px}
-  h1 {font-family:Impact,'Arial Black',sans-serif;font-size:clamp(35px,6vw,60px);line-height:1.1;letter-spacing:1px;margin:14px 0 10px;text-shadow:3px 3px #071629}
-  h1 span {color:#e64d56}
-  .subtitle {font-size:clamp(15px,2.4vw,19px);line-height:1.5;color:#d9e8f5}
-  .construction {background:#ffdb4d;color:#161616;border:5px ridge #f5f5f5;padding:12px;margin:24px auto 20px;font:bold clamp(21px,4vw,31px) 'Arial Black',Arial,sans-serif;letter-spacing:1px;max-width:640px}
-  section {background:#0e2543;border:3px ridge #789cb9;padding:22px;margin:18px auto;line-height:1.7;box-shadow:4px 4px 0 #000}
-  h2 {font-size:21px;color:#d7ebff;margin:0 0 12px}
-  p {margin:10px auto;max-width:600px}
-  a {color:#8fe8ff}
-  .status {font:700 14px 'Courier New',monospace;color:#f9df8d}
-  .counter {display:inline-block;background:#030707;border:3px inset #a7b4bc;color:#79f6a3;font:26px 'Courier New',monospace;padding:6px 13px;letter-spacing:3px}
-  .badges {margin:23px 0 12px}
-  .badge {display:inline-block;vertical-align:middle;background:#1a3768;border:3px outset #b2c8dd;color:#fff;font:700 12px Arial,sans-serif;padding:7px 12px;margin:4px}
-  footer {color:#bdcbdc;font:13px 'Courier New',monospace;line-height:1.8;margin:24px 0}
-  @media(max-width:480px){main{margin:18px auto}header{padding:20px 12px}}
-</style>
-</head>
-<body>
-<main>
-  <header>
-    <div class="eyebrow">★ WELCOME TO THE PROJECT PAGE ★</div>
-    <h1>LET'S GET SOME <span>W'S</span> BRO!</h1>
-    <div class="subtitle">An Econometric Investigation into Why the Boys Keep Taking L's on the Road</div>
-  </header>
-  <div class="construction">🚧 PAGE UNDER CONSTRUCTION 🚧</div>
-  <section>
-    <h2>🏒 Research in Progress</h2>
-    <p>This page accompanies an econometrics research poster examining home-ice advantage in hockey, including the relationships between winning, scheduling, rest, and travel.</p>
-    <p>Research notebooks, methodology, results, and supporting references will be posted here as the project materials are finalized.</p>
-    <p class="status">STATUS: SITE IN DEVELOPMENT · PLEASE CHECK BACK</p>
-  </section>
-  <section>
-    <h2>Thanks for stopping by!</h2>
-    <p>In the meantime, you can visit my <a href="https://github.com/zsaylors">GitHub profile</a>.</p>
-    <p style="font-size:13px;color:#bfd0e0">VISITOR COUNTER (1997 EDITION)</p>
-    <div class="counter" aria-label="Decorative retro visitor counter">0001997</div>
-  </section>
-  <div class="badges"><span class="badge">BEST VIEWED IN<br>NETSCAPE NAVIGATOR 4.0</span><span class="badge">Y2K READY ✓</span><span class="badge">HANDCRAFTED HTML</span></div>
-  <footer>© 2026 · NHL HOME-ICE ADVANTAGE PROJECT<br>Made with a little 1990s web nostalgia. ❄</footer>
-</main>
-</body>
-</html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Let's Get Some W's Bro | NHL Home-Ice Advantage</title><meta name="description" content="An econometric investigation of NHL home-ice advantage, scheduling, travel, and related factors."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main><header class="article-header"><h1>Let's Get Some W's Bro</h1><p class="subtitle">An Econometric Investigation into Why the Boys Keep Taking L’s on the Road</p><p class="author">Zak Saylors</p><p class="affiliation">Weber State University · ECON 6550: Econometrics</p></header><article>
+<section id="section-1"><h2>1. Main thesis</h2>
+<p class="draft-note">[Abstract to be added.]</p>
+</section>
+<section id="section-2"><h2>2. Main NHL analysis</h2>
+<h3 id="s-2-1">2.1 Data preparation and reconciliation</h3>
+<p>The study covers 18 NHL regular seasons (2008–09 through 2025–26). MoneyPuck (n.d.) supplied 111 columns of team-game statistics. Each game was validated to contain two team records. Game IDs, dates and historical team abbreviations were reconciled with official NHL schedules (National Hockey League, n.d.) and outcomes, which served as the authoritative source for venue assignments and results.</p>
+<p>The audit corrected 106 erroneous home/away labels and reconciled historical team identifiers. Four official games lacked MoneyPuck records. The resulting merged dataset contained 21,608 games (43,216 team-game observations). The final regression sample contains 21,268 games (42,536 observations) after excluding records without required scheduling or travel measures.</p>
+<h3 id="s-2-2">2.2 Observed home-ice advantage</h3>
+<p>The first step is to test whether home teams win more often than away teams. Across the preliminary sample, home teams won 54.31% of games versus 45.69% away, a difference of 8.63 percentage points (pp), using unrounded rates. Home teams won more than half of games in every season; the lowest seasonal rate was approximately 51.9%.</p>
+<div class="equation">\[\mathrm{Home} advantage (pp) = 100 \times  (\text{\text{\text{home} win} rate} - \text{\text{away} win rate})\]</div>
+<figure class="placeholder"><figcaption>INSERT NHL_Home_Advantage_By_Season.png Here</figcaption></figure>
+<h3 id="s-2-3">2.3 Team-season fixed effects</h3>
+<p>Team quality changes over time. To account for persistent differences in performance across teams and seasons, the analysis uses a linear probability model (LPM), where Win is 1 for a win and 0 otherwise, Home is a venue indicator, and γᵢ,ₛ is a team-season fixed effect.</p>
+<div class="equation">\[Win_{i,g} = \alpha + \beta_{h} Home_{i,g} + \gamma_{i,s} + \varepsilon_{i,g}\]</div>
+<p>The hypothesis is βₕ &gt; 0. The preliminary adjusted home coefficient is +8.63 pp (SE 0.66 pp; 95% CI [7.34, 9.93]; p &lt; .001). Standard errors are clustered by game because the two team outcomes are related. Fixed effects account for average team-season differences, not every game-specific difference in quality.  The estimated home-ice advantage remained virtually unchanged after introducing team-season fixed effects, suggesting that differences in average team strength do not explain the observed home/away win-rate gap.</p>
+<h3 class="group-heading">Scheduling, rest and travel</h3>
+<h3 id="s-2-4">2.4 Back-to-back games (B2B)</h3>
+<p>Playing on consecutive calendar days may reduce performance. An interaction model tests whether this association differs between home and away games.</p>
+<div class="equation">\[Win_{i,g} = \alpha + \beta_{h} Home_{i,g} + \beta_{b} B2B_{i,g} + \beta_{int}(Home_{i,g} \times  B2B_{i,g}) + \gamma_{i,s} + \varepsilon_{i,g}\]</div>
+<p>In the preliminary model, B2Bs occurred in 22.9% of away observations versus 10.8% at home. The away B2B coefficient was −4.27 pp (p &lt; .001); the interaction was +0.29 pp (p = .842), implying a home B2B association of −3.98 pp. The interaction provides no evidence that the penalty differs by venue. The imbalance in exposure, rather than a demonstrated difference in fatigue effects, is the potential mechanism.</p>
+<figure class="placeholder"><figcaption>INSERT Figure_2_Back_to_Back_Frequency.png Here</figcaption></figure>
+<h3 id="s-2-5">2.5 Opponent rest and relative rest</h3>
+<p>Rest is measured using calendar days since the previous regular-season game within each team-season, based on the complete official schedule. Relative rest is the team’s rest minus its opponent’s rest; both team observations are retained. The schedule audit identified 664 missing rest differentials, and unknown values were excluded from the rest regression rather than imputed.</p>
+<div class="equation">\[RestDiff_{i,g} = Rest_{i,g} - Rest_{j,g}\]</div>
+<div class="equation">\[Win_{i,g} = \alpha + \beta_{h} Home_{i,g} + \beta_{r} RestDiff_{i,g} + \gamma_{i,s} + \varepsilon_{i,g}\]</div>
+<p>The hypothesis is βᵣ &gt; 0. On the common travel-analysis sample, relative rest is associated with +0.826 pp per additional day (p &lt; .01), reducing the home coefficient from +8.647 to +8.273 pp. Rest accounts for a modest change in the estimated home coefficient, not the entire advantage.</p>
+<h3 id="s-2-6">2.6 Geographic travel distance</h3>
+<p>The hypothesis is that greater travel relative to the opponent reduces win probability. Historical arena aliases were normalized while distinct physical venues were retained (e.g., Nassau Coliseum and Barclays Center). Venue coverage was audited, and coordinates were geocoded and validated. Travel is estimated as the geographic distance between consecutive game venues, not actual team itineraries. It cannot capture intermediate trips home, flight schedules or recovery time.</p>
+<div class="equation">\[TravelDiff_{i,g} = (Miles_{i,g} - Miles_{j,g}) / 1,000\]</div>
+<div class="equation">\[Win_{i,g} = \alpha + \beta_{h} Home_{i,g} + \beta_{r} RestDiff_{i,g} + \beta_{D} TravelDiff_{i,g} + \gamma_{i,s} + \varepsilon_{i,g}\]</div>
+<p>The estimated travel coefficient is +0.201 pp per 1,000 relative miles (p = .646; 95% CI [−0.656, 1.057]). Excluding transitions over 3,000 miles gives +0.404 pp (p = .365). Neither supports the hypothesized negative association. Adding travel leaves R² essentially unchanged at 0.0462.</p>
+<h3 class="group-heading">Time zones and integrated results</h3>
+<h3 id="s-2-7">2.7 Time-zone displacement</h3>
+<p>Time-zone changes are measured from venue UTC offsets between consecutive games. Roughly 71.1% of team-game transitions involve no offset change. The model tests whether greater absolute displacement relative to the opponent reduces win probability.</p>
+<div class="equation">\[TZDiff_{i,g} = |\Delta TZ_{i,g}| - |\Delta TZ_{j,g}|\]</div>
+<div class="equation">\[Win_{i,g} = \alpha + \beta_{h} Home_{i,g} + \beta_{r} RestDiff_{i,g} + \beta_{D} TravelDiff_{i,g} + \beta_{t} TZDiff_{i,g} + \gamma_{i,s} + \varepsilon_{i,g}\]</div>
+<p>The estimated time-zone coefficient is +0.159 pp per relative hour (p = .772). Travel and time-zone displacement are strongly correlated (r = .798), which may reduce precision. Separating eastward and westward exposure yields +0.012 pp and +0.308 pp per relative hour, respectively; neither is significant. A Wald test finds no detectable difference between directions (p = .624). UTC offset changes can also reflect daylight saving time.</p>
+<h3 id="s-2-8">2.8 Final integrated model</h3>
+<p>Four models are estimated on the same 42,536 team-game observations to isolate specification changes from sample changes. The full model combines all measured scheduling and travel factors.</p>
+<div class="equation">\[\begin{aligned}& Win_{i,g} = \alpha + \beta_{h} Home_{i,g} + \beta_{b} B2B_{i,g} + \beta_{r} RestDiff_{i,g}\\ & + \beta_{D} TravelDiff_{i,g} + \beta_{t} TZDiff_{i,g} + \gamma_{i,s} + \varepsilon_{i,g}\end{aligned}\]</div>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Variable (pp)</th><th scope="col">Baseline</th><th scope="col">Scheduling</th><th scope="col">Travel</th><th scope="col">Full</th></tr></thead><tbody><tr><td>Home</td><td>8.647</td><td>7.988</td><td>8.374</td><td>8.069</td></tr><tr><td>B2B</td><td>—</td><td>−3.527</td><td>—</td><td>−3.514</td></tr><tr><td>Rest / day</td><td>—</td><td>0.506</td><td>0.798</td><td>0.485</td></tr><tr><td>Travel / 1,000 mi</td><td>—</td><td>—</td><td>0.038</td><td>0.027</td></tr><tr><td>Time zone / hour</td><td>—</td><td>—</td><td>0.159</td><td>0.130</td></tr><tr><td>R²</td><td>0.0457</td><td>0.0468</td><td>0.0462</td><td>0.0468</td></tr></tbody></table></div>
+<p>The adjusted home coefficient remains +8.07 pp (95% CI [6.61, 9.53]; p &lt; .001). B2B is the strongest measured scheduling association (−3.51 pp; p &lt; .001). Rest is suggestive (+0.485 pp/day; p = .055), while travel (p = .970) and time zones (p = .813) are not distinguishable from zero. B2B exposure is 23.1% away versus 10.9% home in this final sample.</p>
+<figure class="placeholder"><figcaption>INSERT Figure_5_Home_Advantage_Model_Stability.png Here</figcaption></figure>
+<figure class="placeholder"><figcaption>INSERT Figure_3_Final_Regression_Coefficients.png Here</figcaption></figure>
+<h3 class="group-heading">Counterfactual analysis</h3>
+<h3 id="s-2-9">2.9 How much of the advantage is associated with scheduling?</h3>
+<p>Using the full regression model from the previous section, a counterfactual analysis was conducted to estimate how much scheduling and travel differences contribute to the observed home-ice advantage. This was done by comparing predicted win rates under actual conditions with those under hypothetical conditions, while keeping the estimated regression coefficients unchanged.</p>
+<p>Since each game contains two team-game observations, the following equation combines the predicted win probabilities of both teams into a single predicted home-win probability.</p>
+<div class="equation">\[\widehat P(\text{\text{home} win}) = [1 + \widehat P(\text{\text{home} team wins}) - \widehat P(\text{\text{away} team wins})] / 2\]</div>
+<p>First, set both B2B indicators to zero, holding all other variables fixed. Next, also set relative rest, travel and time-zone differences to zero. The contribution is the average difference between observed-condition and equalized-condition predictions.</p>
+<div class="equation">\[\mathrm{Contribution} = \mathrm{mean}[\widehat P(\text{observed}) - \widehat P(\text{equalized})]\]</div>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Scenario</th><th scope="col">Home win rate</th><th scope="col">Reduction (pp)</th><th scope="col">Share of excess</th></tr></thead><tbody><tr><td>Observed</td><td>54.3257%</td><td>—</td><td>—</td></tr><tr><td>No B2B</td><td>54.1118%</td><td>0.2139</td><td>4.95%</td></tr><tr><td>All four equalized</td><td>54.0367%</td><td>0.2890</td><td>6.68%</td></tr></tbody></table></div>
+<p>The B2B contribution has an approximate 95% CI of [0.148, 0.280] pp. The combined contribution has a 95% CI of [−0.036, 0.614] pp, which includes zero. The shares use the observed excess above 50% (4.3257 pp), not the home-away win-rate gap.</p>
+<p>Individual model-implied contributions are +0.214 pp for B2B, +0.110 pp for rest, −0.008 pp for travel and −0.027 pp for time zones. These are hypothetical comparisons, not causal estimates of changing the NHL schedule. In reality, changing B2B exposure could also change rest and travel.</p>
+<h3 id="s-2-10">2.10 Main findings and limitations</h3>
+<p>Home-ice advantage persists after controlling for team-season differences and measured scheduling and travel factors. Away teams face B2Bs more frequently, but the measured factors account for only a small share of the observed excess home wins in the fitted model. The remaining home coefficient cannot be attributed to any single unmeasured mechanism.</p>
+<p>The observational design cannot establish causation. Injuries, opponent form, starting goaltender quality, venue characteristics and nonrandom scheduling may also influence the results. Geographic displacement is an imperfect proxy for actual travel and fatigue. Insignificant estimates do not establish that a factor has no effect.</p>
+</section>
+<section id="section-3"><h2>3. Additional NHL investigations</h2>
+<h3 id="s-3-1">3.1 Crowd presence and officiating</h3>
+<p>Previous research has produced mixed findings regarding the influence of spectators on NHL officiating. Guérette et al. (2021) found that the home team&#x27;s advantage in penalty calls diminished in the absence of spectators, while Szabó (2022) found no statistically significant effect of spectator presence on NHL penalty calls.</p>
+<p>Pandemic-era attendance restrictions offer an opportunity to examine whether spectators are associated with differences in penalty measures. Documented attendance restrictions and attendance records from the NHL Games Database (flynn28, n.d.) were used to classify games; uncertain classifications were excluded. The final sample contains 478 games without spectators and 388 with spectators.</p>
+<div class="equation">\[PenaltyDiff_{g} = \mathrm{penaltiesFor}(\text{home}) - \mathrm{penaltiesFor}(\text{away})\]</div>
+<div class="equation">\[PenaltyDiff_{g} = \alpha + \beta_{c} Spectators_{g} + \gamma_{h} + \delta DayIndex_{g} + \varepsilon_{g}\]</div>
+<p>The hypothesis is that the home/away penalties differ with crowd presence. After controlling for differences between home teams and changes in penalty differentials over time, the estimated spectator coefficient is −0.374 penalties per game (95% CI [−0.761, 0.012]; p = .057). As a robustness check, the linear time trend was replaced with calendar-month fixed effects, yielding a similar result (p = .060). Restricting the analysis to U.S. home teams reduced the estimated coefficient to −0.298 (p = .183), providing weaker evidence of an association between spectator presence and penalty differentials.</p>
+<p>The evidence is suggestive, not conclusive. Crowd exposure is not randomly assigned; pandemic restrictions, geography and scheduling may also influence the results. The results suggest a potential association between spectator presence and penalty differentials, but do not establish referee favoritism.</p>
+<h3 id="s-3-2">3.2 Regulation, overtime and shootouts</h3>
+<p>Does home advantage diminish when games extend beyond regulation? The analysis compares home win rates by ending type across 20,221 nonneutral NHL games from 2008–09 through 2024–25, using a game-level LPM with home and away-team-season fixed effects and robust standard errors.</p>
+<div class="equation">\[HomeWin_{g} = \alpha + \beta_{o} OT_{g} + \beta_{s} SO_{g} + \gamma_{h,s} + \delta_{a,s} + \varepsilon_{g}\]</div>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Ending</th><th scope="col">Games</th><th scope="col">Home wins</th><th scope="col">Adjusted vs. REG</th></tr></thead><tbody><tr><td>Regulation</td><td>15,574</td><td>55.55%</td><td>Reference</td></tr><tr><td>Overtime</td><td>2,631</td><td>52.03%</td><td>−2.87 pp (p = .006)</td></tr><tr><td>Shootout</td><td>2,016</td><td>49.31%</td><td>−6.16 pp (p &lt; .001)</td></tr></tbody></table></div>
+<p>Home advantage is strongest among regulation-ending games and weakest among shootouts. Ending type is determined during gameplay, however, so the comparison cannot establish that overtime or shootouts cause a reduction in home advantage.</p>
+<h3 id="s-3-3">3.3 Goaltender rotation</h3>
+<p>Since teams frequently rotate goaltenders during back-to-back games, an additional analysis was conducted to determine whether goaltender rotation is associated with a lower probability of winning.</p>
+<p>Using MoneyPuck (n.d.) goaltender data, the primary goaltender was identified as the goalie with the greatest ice time in each game. Rotation was recorded when this goaltender differed from the team&#x27;s primary goaltender in its previous game.</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Location</th><th scope="col">Non-B2B</th><th scope="col">B2B</th></tr></thead><tbody><tr><td>Home</td><td>31.56%</td><td>55.25%</td></tr><tr><td>Away</td><td>37.45%</td><td>61.57%</td></tr></tbody></table></div>
+<p>A linear probability model was estimated across 7,936 games from 2008–09 through 2014–15, controlling for back-to-back scheduling and home- and away-team-season fixed effects.</p>
+<div class="equation">\[HomeWin_{g} = \alpha + \beta_{1} HomeRotation_{g} + \beta_{2} AwayRotation_{g} + \beta_{3} HomeB2B_{g} + \beta_{4} AwayB2B_{g} + \gamma_{h,s} + \delta_{a,s} + \varepsilon_{g}\]</div>
+<p>Home goaltender rotation was associated with a −3.98 pp change in home-win probability, while away goaltender rotation was associated with a +4.14 pp change. Both estimates were statistically significant (p &lt; .01).</p>
+<p>Additional robustness checks accounting for prior goaltender performance and restricting the sample to games without goaltender substitutions yielded similar results.</p>
+<p>Although goaltender rotation may partially explain the disadvantage associated with back-to-back games, its contribution has not been quantified. Goaltender quality, injuries, fatigue and coaching decisions may also influence the results.</p>
+</section>
+<section id="section-4"><h2>4. ACHA and Weber State</h2>
+<h3 id="s-4-1">4.1 Home advantage in collegiate club hockey</h3>
+<p>To examine whether the pattern extends beyond professional hockey, the analysis compares ACHA Men’s Division 2 standings (American Collegiate Hockey Association, n.d.) over 2023–24 through 2025–26 (560 team-season records). League-wide rates are weighted by games played rather than averaging individual team percentages.</p>
+<div class="equation">\[\mathrm{Home} win rate = \sum \text{\text{home} wins} / \sum \text{\text{home} games played}\]</div>
+<div class="equation">\[\text{Away win rate} = \sum \text{\text{away} wins} / \sum \text{\text{away} games played}\]</div>
+<p>The pooled home win rate is 56.63%, compared with 43.07% away, a gap of +13.55 pp using unrounded values. This is a descriptive standings-based comparison, not an adjusted NHL-style regression; differences in competition, scheduling and record definitions limit direct comparisons.</p>
+<h3 id="s-4-2">4.2 Utah programs and Weber State</h3>
+<p>The Utah comparison shows considerable variation: Utah State (+23.69 pp), University of Utah (+18.36 pp), and Weber State (−4.76 pp) in home–away win-rate differences across the three seasons.</p>
+<figure class="placeholder"><figcaption>INSERT acha_utah_compact.png Here</figcaption></figure>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Weber State</th><th scope="col">2023–24</th><th scope="col">2024–25</th><th scope="col">2025–26</th></tr></thead><tbody><tr><td>Home win rate</td><td>69.6%</td><td>52.2%</td><td>91.7%</td></tr><tr><td>Away win rate</td><td>46.2%</td><td>76.9%</td><td>100.0%</td></tr><tr><td>Home-away gap</td><td>+23.41 pp</td><td>−24.75 pp</td><td>−8.33 pp</td></tr><tr><td>Road win rank</td><td>72 / 167</td><td>12 / 165</td><td>1 / 179</td></tr></tbody></table></div>
+<figure class="placeholder"><figcaption>INSERT acha_weber_compact.png Here</figcaption></figure>
+<p>Weber State’s home-away gap changes substantially across seasons. In 2025–26, the team won every recorded away game, ranking first among 179 eligible teams by road win rate. These descriptive results do not establish a persistent away advantage or identify its causes.</p>
+</section>
+<section id="section-5"><h2>5. Data, notebooks and references</h2>
+<h3 class="group-heading">Data sources</h3>
+<p class="reference">American Collegiate Hockey Association. (n.d.). Men’s Division 2 standings [Data set]. <a href="https://www.achahockey.org/">https://www.achahockey.org/</a></p>
+<p class="reference">flynn28. (n.d.). NHL games database [Data set]. Kaggle. <a href="https://www.kaggle.com/datasets/flynn28/nhl-games-database">https://www.kaggle.com/datasets/flynn28/nhl-games-database</a> (CC BY 4.0; scraped from Hockey-Reference.com).</p>
+<p class="reference">MoneyPuck. (n.d.). NHL team-game and goaltender statistics [Data set]. <a href="https://moneypuck.com/data.htm">https://moneypuck.com/data.htm</a></p>
+<p class="reference">National Hockey League. (n.d.). NHL public API [Data set]. <a href="https://api-web.nhle.com/">https://api-web.nhle.com/</a></p>
+<h3 class="group-heading">Research notebooks</h3><ul class="notebooks"><li><code>01_NHL_Data_Preparation</code></li><li><code>02_NHL_Main_Econometrics_REPAIRED</code></li><li><code>03_NHL_Literature_Extensions</code></li><li><code>04_ACHA_Weber_State_Local</code></li></ul>
+<h3 class="group-heading">Academic references and background reading</h3>
+<p class="reference">Doyle, J. M., &amp; Leard, B. (2012). Variations in home advantage: Evidence from the National Hockey League. Journal of Quantitative Analysis in Sports, 8(2), 1–27. <a href="https://doi.org/10.1515/1559-0410.1446">https://doi.org/10.1515/1559-0410.1446</a></p>
+<p class="reference">Guérette, J., Blais, C., &amp; Fiset, D. (2021). The absence of fans removes the home advantage associated with penalties called by National Hockey League referees. PLOS ONE, 16(8), e0256568. <a href="https://doi.org/10.1371/journal.pone.0256568">https://doi.org/10.1371/journal.pone.0256568</a></p>
+<p class="reference">Szabó, D. Z. (2022). The impact of differing audience sizes on referees and team performance from a North American perspective. Psychology of Sport and Exercise, 60, 102162. <a href="https://doi.org/10.1016/j.psychsport.2022.102162">https://doi.org/10.1016/j.psychsport.2022.102162</a></p>
+</section>
+</article><footer>Zak Saylors · Weber State University · December 2026</footer></main></body></html>
